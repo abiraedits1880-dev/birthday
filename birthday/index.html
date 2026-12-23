@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#08050f">
+  <meta name="description" content="A little birthday surprise for Aleeha.">
+  <title>Aleeha — Birthday Surprise</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Pacifico&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <div id="intro" class="intro-screen">
+    <div class="intro-stars">✦　♡　✧　✦　♡　✧</div>
+    <div class="intro-crown">♛</div>
+    <p class="eyebrow">A LITTLE SURPRISE FOR</p>
+    <h1 class="intro-name">Aleeha<span>♡</span></h1>
+    <p class="intro-sub">Chachu ki sab se pyari si guriya</p>
+    <div id="count-number" class="count-number" aria-live="polite"></div>
+    <button id="start-btn" class="primary-btn intro-btn"><span>🎁</span> Surprise kholo</button>
+    <p class="intro-hint">Volume on kar lena ♡</p>
+  </div>
+
+  <main id="birthday" class="page-shell" hidden>
+    <div class="ambient-glow glow-one"></div><div class="ambient-glow glow-two"></div>
+    <div class="float-layer" aria-hidden="true"></div>
+    <header class="topbar">
+      <div class="brand"><span>♛</span><span>Aleeha</span></div>
+      <span class="top-label">♡ Lots of Love ♡</span>
+      <button class="sound-btn" id="sound-btn" aria-label="Sound toggle">♫</button>
+    </header>
+
+    <section class="hero-image-section" aria-label="Happy Birthday Aleeha">
+      <img class="hero-background-image" src="./public/images/hero-background.webp" alt="Aleeha seated among glowing pink clouds and stars">
+      <div class="hero-image-overlay">
+        <p class="hero-image-happy">Happy</p>
+        <h1>Birthday <span>Aleeha!</span></h1>
+        <div class="hero-image-heart">♡ ✦ ♡</div>
+      </div>
+    </section>
+
+    <section class="quick-grid section-pad">
+      <div class="quick-card"><span>🎁</span><b>Special si gift</b><small>Sirf tumhare liye</small></div>
+      <div class="quick-card"><span>🎂</span><b>Birthday Cake</b><small>Cake aur khushiyan</small></div>
+      <div class="quick-card"><span>💗</span><b>Dher sara pyaar</b><small>Chachu ki taraf se</small></div>
+    </section>
+
+    <section class="message-card section-pad" id="message">
+      <div class="section-kicker"><span>♡</span> EK CHOTA SA PAIGHAAM <span>♡</span></div>
+      <div class="message-inner">
+        <div class="message-photo-wrap">
+          <img src="./public/images/chachu-aleeha.webp" alt="Chachu aur Aleeha" class="message-photo">
+          <span class="photo-caption">Chachu &amp; Aleeha ♡</span>
+        </div>
+        <div class="message-copy">
+          <h2 class="script">Meri pyari Aleeha,</h2>
+          <p>Aaj tumhara birthday hai aur Chachu ki taraf se tumhare liye bohat saari duaein aur dher sara pyaar!</p>
+          <p>Allah tumhein hamesha sehat, khushi, hifazat aur kamyabi de. Tumhari zindagi rangon, hansi aur khoobsurat lamhon se bhari rahe.</p>
+          <p class="script signoff">Bohat sara pyaar, Chachu ♡</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="wish-section section-pad">
+      <div class="wish-card">
+        <div class="wish-crown">♛</div>
+        <h2 class="script">Ek wish maango!</h2>
+        <p>Aankhein band karo aur apni sab se pyari wish socho.</p>
+        <button class="primary-btn" id="wish-btn">🎁 &nbsp; Cake kholo, Aleeha! &nbsp;♡</button>
+      </div>
+      <div class="balloon-cluster" aria-hidden="true"><i>💗</i><i>💜</i><i>💛</i></div>
+    </section>
+
+    <section class="last-section section-pad">
+      <div class="last-photo-frame">
+        <img src="./public/images/aleeha-black-dress.webp" alt="Aleeha black floral dress mein">
+        <span>Hamari choti star ✨</span>
+      </div>
+      <div class="last-copy">
+        <p class="script">Aleeha...</p>
+        <h2>Hamesha aisi hi pyari si rehna!</h2>
+        <p>Chachu ki taraf se tumhein duniya bhar ki khushiyan. Allah tumhara naseeb roshan kare. Ameen! ♡</p>
+        <div class="big-heart">♥</div>
+      </div>
+    </section>
+    <footer class="footer"><span>👑</span><p>Happy Birthday, Aleeha! 💗</p><span>✨</span><small>Made with lots of love by Chachu ♡</small></footer>
+  </main>
+
+  <div id="cake-modal" class="cake-modal" role="dialog" aria-modal="true" aria-label="Birthday cake surprise" hidden>
+    <div class="cake-card">
+      <button class="close-btn" id="close-cake" aria-label="Band karo">×</button>
+      <div class="cake-sparkles">✦　✧　♡　✦</div>
+      <p class="eyebrow">CHACHU KI TARAF SE</p>
+      <h2>Yeh lo tumhara cake! 🎂</h2>
+      <div class="cake-art" id="cake-art">
+        <div class="flame-row"><span class="candle"><i></i></span><span class="candle"><i></i></span><span class="candle"><i></i></span><span class="candle"><i></i></span><span class="candle"><i></i></span></div>
+        <div class="cake-top"></div><div class="cake-body"><span>♡ Aleeha ♡</span></div><div class="cake-plate"></div>
+      </div>
+      <p class="cake-note" id="cake-note">Ab jaldi se ek wish maango…</p>
+      <p class="tiny-note">5 seconds baad candles khud bujh jayengi</p>
+      <div class="popper" id="popper" hidden>🎊 ✨ 🎉 ✨ 🎊</div>
+      <button class="secondary-btn" id="back-btn">Wapas surprise par ♡</button>
+    </div>
+  </div>
+  <script src="./script.js"></script>
+</body>
+</html>

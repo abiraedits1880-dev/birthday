@@ -1,0 +1,1 @@
+Aleeha Birthday Website — HTML/CSS/JS. The hero section now displays the exact supplied landscape pink-cloud baby image as a full hero background, with 'Happy Birthday Aleeha!' overlaid. The previous hero layout has been removed. Other page sections and original supplied photos remain unchanged. Open index.html in a browser.
